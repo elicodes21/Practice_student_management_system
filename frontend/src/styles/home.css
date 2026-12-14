@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+.title{
+    @apply text-6xl font-bold 
+    bg-gradient-to-r from-blue-500 to-purple-500 text-transparent bg-clip-text;
+}
+.form{
+    @apply bg-white border-2 p-5 m-5;
+}
